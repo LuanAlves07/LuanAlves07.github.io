@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" role="img" aria-label="Luan Alves portfolio preview">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#05070d"/>
+      <stop offset="0.55" stop-color="#080b12"/>
+      <stop offset="1" stop-color="#020409"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f8fbff"/>
+      <stop offset="0.55" stop-color="#c9f0ff"/>
+      <stop offset="1" stop-color="#bda5ff"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <circle cx="210" cy="120" r="180" fill="#8bd8ff" opacity="0.12"/>
+  <circle cx="980" cy="180" r="220" fill="#bda5ff" opacity="0.1"/>
+  <rect x="80" y="78" width="1040" height="474" rx="42" fill="#ffffff" opacity="0.04" stroke="#ffffff" stroke-opacity="0.12"/>
+  <text x="120" y="190" fill="#f5f7fb" font-family="Inter, system-ui, sans-serif" font-size="72" font-weight="800">Luan Alves</text>
+  <text x="120" y="252" fill="#9aa4b7" font-family="Inter, system-ui, sans-serif" font-size="28" font-weight="500">Desenvolvedor Full Stack em formação com visão de produto</text>
+  <rect x="120" y="310" width="220" height="58" rx="29" fill="url(#accent)"/>
+  <text x="162" y="347" fill="#061019" font-family="Inter, system-ui, sans-serif" font-size="22" font-weight="800">Portfolio</text>
+  <text x="120" y="446" fill="#d6dce8" font-family="Inter, system-ui, sans-serif" font-size="24">Java • JavaScript • UI • APIs • SaaS</text>
+  <rect x="770" y="150" width="290" height="290" rx="30" fill="#05070d" stroke="#ffffff" stroke-opacity="0.1"/>
+  <path d="M820 340V240h18v84h54v16h-72Zm104 0 36-100h20l36 100h-18l-10-28h-36l-10 28h-18Zm26-42h26l-13-37-13 37Z" fill="url(#accent)"/>
+</svg>
