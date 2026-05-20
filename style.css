@@ -1722,6 +1722,10 @@ body.nav-open .menu-toggle span:last-child {
   background: var(--gradient-primary);
 }
 
+.project-actions a:last-child {
+  color: var(--color-muted);
+}
+
 .project-actions a:hover {
   transform: translateY(-2px);
   border-color: var(--color-border-strong);
@@ -1732,6 +1736,10 @@ body.nav-open .menu-toggle span:last-child {
 .project-actions a:first-child:hover {
   border-color: rgba(255, 255, 255, 0.5);
   background: var(--gradient-primary);
+}
+
+.project-actions a:last-child:hover {
+  color: var(--color-text);
 }
 
 .project-actions a[href*="github.com"] {
